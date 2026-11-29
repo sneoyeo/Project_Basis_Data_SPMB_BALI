@@ -1,3 +1,6 @@
+CREATE DATABASE IF NOT EXISTS db_spmb_bali;
+
+USE db_spmb_bali;
 -- MySQL dump 10.13  Distrib 8.0.46, for Win64 (x86_64)
 --
 -- Host: localhost    Database: db_spmb_bali
@@ -26,7 +29,7 @@ CREATE TABLE `jalur` (
   `ID_Jalur` varchar(10) NOT NULL,
   `Jalur` varchar(50) NOT NULL,
   PRIMARY KEY (`ID_Jalur`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -58,7 +61,7 @@ CREATE TABLE `pendaftaran` (
   KEY `ID_Jalur` (`ID_Jalur`),
   CONSTRAINT `pendaftaran_ibfk_1` FOREIGN KEY (`NISN`) REFERENCES `siswa` (`NISN`),
   CONSTRAINT `pendaftaran_ibfk_2` FOREIGN KEY (`ID_Jalur`) REFERENCES `jalur` (`ID_Jalur`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -91,7 +94,7 @@ CREATE TABLE `pilihan_sekolah` (
   CONSTRAINT `pilihan_sekolah_ibfk_2` FOREIGN KEY (`ID_Sekolah`) REFERENCES `sekolah` (`ID_Sekolah`),
   CONSTRAINT `pilihan_sekolah_ibfk_3` FOREIGN KEY (`ID_Staff`) REFERENCES `staff` (`ID_Staff`),
   CONSTRAINT `pilihan_sekolah_chk_1` CHECK (((`Status_Penerimaan` is null) or (`Status_Penerimaan` in (_utf8mb4'Diterima',_utf8mb4'Tidak Diterima'))))
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -115,7 +118,7 @@ CREATE TABLE `sekolah` (
   `ID_Sekolah` varchar(10) NOT NULL,
   `Nama_Sekolah` varchar(100) NOT NULL,
   PRIMARY KEY (`ID_Sekolah`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -139,7 +142,7 @@ CREATE TABLE `siswa` (
   `NISN` varchar(10) NOT NULL,
   `Nama` varchar(100) NOT NULL,
   PRIMARY KEY (`NISN`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -166,7 +169,7 @@ CREATE TABLE `staff` (
   PRIMARY KEY (`ID_Staff`),
   UNIQUE KEY `ID_User` (`ID_User`),
   CONSTRAINT `staff_ibfk_1` FOREIGN KEY (`ID_User`) REFERENCES `user` (`ID_User`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -193,7 +196,7 @@ CREATE TABLE `user` (
   `Role` varchar(20) NOT NULL,
   PRIMARY KEY (`ID_User`),
   UNIQUE KEY `Username` (`Username`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
