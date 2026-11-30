@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/Db_spmb_bali.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/config/DBConnection.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/JalurDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/Siswa.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/Jalur.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/Sekolah.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/User.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/Staff.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/Pendaftaran.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/model/PilihanSekolah.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/SiswaDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/SekolahDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/UserDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/StaffDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/PendaftaranDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/dao/PilihanSekolahDAO.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/SiswaController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/JalurController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/PendaftaranController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/PilihanSekolahController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/UserController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/SekolahController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/controller/StaffController.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/Login.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/Dashboard.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormDataSiswa.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormDataJalur.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormDataSekolah.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormDataStaff.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormDataPendaftaran.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormPilSekolah.java</file>
+            <file>file:/C:/Users/ASUS/Documents/NetBeansProjects/db_spmb_bali/src/db_spmb_bali/view/FormDataUSer.java</file>
+        </group>
+    </open-files>
+</project-private>
