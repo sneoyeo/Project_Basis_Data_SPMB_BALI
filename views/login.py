@@ -230,7 +230,7 @@ class LoginPage(ctk.CTk):
     # Keterangan bawah
         self.footer = ctk.CTkLabel(
             self.panel_kanan,
-            text="SPMB Bali | Tahun Ajaran 2025/2026",
+            text="SPMB Bali | Tahun Ajaran 2026/2027",
             font=("Arial", 11),
             text_color="gray"
         )
