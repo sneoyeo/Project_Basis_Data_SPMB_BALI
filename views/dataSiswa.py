@@ -523,12 +523,6 @@ class SiswaPage(ctk.CTkFrame):
                 f"Data siswa tidak berhasil disimpan:\n{e}"
             )
 
-        finally:
-            if cursor is not None:
-                cursor.close()
-
-            conn.close()
-
     # EDIT SISWA
 
     def edit_siswa(self):
@@ -565,14 +559,7 @@ class SiswaPage(ctk.CTkFrame):
                 "Gagal Mengedit",
                 f"Data siswa tidak berhasil diperbarui:\n{e}"
             )
-
-        finally:
-
-            if cursor is not None:
-                cursor.close()
-
-            conn.close()
-
+            
     # HAPUS SISWA
 
     def hapus_siswa(self):
@@ -611,12 +598,6 @@ class SiswaPage(ctk.CTkFrame):
                 "oleh data pendaftaran.\n\n"
                 f"Detail: {e}"
             )
-        finally:
-
-            if cursor is not None:
-                cursor.close()
-
-            conn.close()
 
     # RESET FORM
 
